@@ -3,8 +3,9 @@
 .env.*
 !.env.example
 
-# Git and editor files
+# Git, CI, and editor files
 .git
+.github
 .gitignore
 .idea
 .vscode
