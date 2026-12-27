@@ -1,0 +1,14 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Git and editor files
+.git
+.gitignore
+.idea
+.vscode
+.DS_Store
+
+# Documentation
+*.md
